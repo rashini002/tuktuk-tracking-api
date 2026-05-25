@@ -10,7 +10,7 @@ const options = {
     },
     servers: [
   {
-    url: 'https://tuktuk-tracking-api-production.up.railway.app',
+    url: 'https://tuktuk-tracking-api-production-7898.up.railway.app/api-docs',
     description: 'Production Server'
   },
   {
